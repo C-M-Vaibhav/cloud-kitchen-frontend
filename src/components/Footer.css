@@ -1,0 +1,25 @@
+/* src/components/Footer.css */
+.site-footer {
+  background-color: #4a6fa5; /* Matches the blue tone in image_0dee05.png */
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.footer-cta { margin-bottom: 50px; }
+
+.cta-button {
+  padding: 10px 30px;
+  border-radius: 20px;
+  border: none;
+  background: white;
+  color: #4a6fa5;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 30px;
+  background-color: #1a2a40; /* Darker blue for the bottom strip */
+}
